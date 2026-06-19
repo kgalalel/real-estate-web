@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwellosophy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="buy.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav>
+        <a href="index.html" class="logo">
+           <h1>Dwellosophy</h1>
+        </a>
+
+        <ul>
+            <li><a href="listing.html?type=rent">Rent</a></li>
+            <li><a href="listing.html?type=buy">Buy</a></li>
+            <li><a href="sell.html">Sell</a></li>
+            <li><a href="agents.html">Agents</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+            <li><a href="advice.html">Advice</a></li>
+
+            <li class="auth-link">
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="signup.html">Sign Up</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="results-page">
+
+    <div class="property-list">
+
+        <h2 id="pageTitle"></h2>
+
+        <div class="property-card">
+
+            <img src="homepage_house.jpg" alt="Property">
+
+            <div class="property-info">
+                <h3>House • Sandton</h3>
+
+                <p class="price">
+                    R2 500 000
+                </p>
+
+                <p>
+                    4 Bedrooms • 3 Bathrooms • 2 Garages
+                </p>
+
+                <p>
+                    Pool • Garden • Solar
+                </p>
+
+                <div class="agent">
+                    Listed by: John Smith
+                </div>
+            </div>
+
+            <div class="property-actions">
+                <button>❤ Save</button>
+                <button>⚖ Compare</button>
+
+                <a href="property-detail.html">
+                    View Property
+                </a>
+            </div>
+
+        </div>
+        <div class="property-card">
+
+            <img src="homepage_house.jpg" alt="Property">
+
+            <div class="property-info">
+                <h3>House • Sandton</h3>
+
+                <p class="price">
+                    R2 500 000
+                </p>
+
+                <p>
+                    4 Bedrooms • 3 Bathrooms • 2 Garages
+                </p>
+
+                <p>
+                    Pool • Garden • Solar
+                </p>
+
+                <div class="agent">
+                    Listed by: John Smith
+                </div>
+            </div>
+
+            <div class="property-actions">
+                <button>❤ Save</button>
+                <button>⚖ Compare</button>
+
+                <a href="property-detail.html">
+                    View Property
+                </a>
+            </div>
+
+        </div>
+
+        <div class="property-card">
+
+            <img src="homepage_house.jpg" alt="Property">
+
+            <div class="property-info">
+
+                <h3>Townhouse • Midrand</h3>
+
+                <p class="price">
+                    R1 850 000
+                </p>
+
+                <p>
+                    3 Bedrooms • 2 Bathrooms
+                </p>
+
+                <p>
+                    Security Estate • Fibre
+                </p>
+
+                <div class="agent">
+                    Listed by: Sarah Jones
+                </div>
+
+            </div>
+
+            <div class="property-actions">
+
+                <button>❤ Save</button>
+                <button>⚖ Compare</button>
+
+                <a href="property-details.html">
+                    View Property
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="map-section">
+
+        <h3>Map View</h3>
+
+        <div id="map"></div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+
+            <h3>Dwellosophy</h3>
+
+            <p>
+                South Africa's modern property marketplace
+                connecting buyers, renters, sellers and agents.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Property</h3>
+
+            <a href="listing.html?type=buy">Buy</a>
+            <a href="listing.html?type=rent">Rent</a>
+            <a href="sell.html">Sell</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Company</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="agents.html">Agents</a>
+            <a href="advice.html">Advice</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <p>Johannesburg, South Africa</p>
+            <p>info@dwellosophy.co.za</p>
+            <p>+27 11 123 4567</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2025 Dwellosophy. All Rights Reserved.
+        </p>
+         <a href="admin-login.html">
+        Administration
+         </a>
+    </div>
+
+</footer>
+<script>
+
+function initMap(){
+
+    const southAfrica = {
+        lat: -30.5595,
+        lng: 22.9375
+    };
+
+    const map = new google.maps.Map(
+        document.getElementById("map"),
+        {
+            zoom: 5,
+            center: southAfrica
+        }
+    );
+
+
+    new google.maps.Marker({
+        map: map,
+        position:{
+            lat:-26.2041,
+            lng:28.0473
+        },
+        title:"Johannesburg Property"
+    });
+
+
+    new google.maps.Marker({
+        map: map,
+        position:{
+            lat:-25.7479,
+            lng:28.2293
+        },
+        title:"Pretoria Property"
+    });
+
+
+}
+
+</script>
+
+
+<script async
+src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDdfsoxzrC1HhRvfYsB5jwWbqT5jpbxQ2s&callback=initMap">
+</script>
+</body>
+</html>

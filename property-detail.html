@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="property-details.css"/>
+    <script src="script.js" defer></script>
+    <title>Dwellosophy | Property Details</title>
+</head>
+<body>
+    <header>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav>
+            <a href="index.html" class="logo">
+               <h1>Dwellosophy</h1>
+            </a>
+            <ul>
+                <li><a href="listing.html?type=rent">Rent</a></li>
+                <li><a href="listing.html?type=buy">Buy</a></li>
+                <li><a href="sell.html">Sell</a></li>
+                <li><a href="agents.html">Agents</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="advice.html">Advice</a></li>
+
+                <li class="auth-link"><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="property-details-header">
+        <h2>Property Details</h2>
+    </section>
+
+    <section class="property-gallery">
+        <img src="homepage_house.jpg" alt="Property image">
+    </section>
+
+    <section class="property-detail-content">
+
+        <div class="property-main">
+
+            <div class="price-card">
+                <h4>R 4 500 000</h4>
+            </div>
+
+            <div class="detail-card">
+                <h3>Property Description</h3>
+                <p>
+                    Set behind a jacaranda-lined pavement in one of Johannesburg's most
+                    walkable suburbs, this single-storey home pairs its original brick
+                    shell with a considered, light-filled renovation. The open-plan
+                    kitchen and living area opens fully onto a north-facing garden and
+                    pool, while the original Oregon pine floors and pressed-ceiling
+                    detailing have been restored throughout.
+                </p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Property Major Details</h3>
+                <ul class="major-details-grid">
+                    <li><span>Property Type</span><strong>Freehold House</strong></li>
+                    <li><span>Bedrooms</span><strong>4</strong></li>
+                    <li><span>Bathrooms</span><strong>3</strong></li>
+                    <li><span>Erf Size</span><strong>645 m&sup2;</strong></li>
+                    <li><span>Floor Size</span><strong>238 m&sup2;</strong></li>
+                    <li><span>Garages</span><strong>2</strong></li>
+                </ul>
+            </div>
+
+            <div class="detail-card">
+                <h3>Property Features</h3>
+                <div class="features-tags">
+                    <span>Swimming Pool</span>
+                    <span>Garden</span>
+                    <span>Solar Geyser</span>
+                    <span>Backup Inverter</span>
+                    <span>Borehole</span>
+                    <span>Pet Friendly</span>
+                    <span>Fibre Ready</span>
+                    <span>Alarm &amp; CCTV</span>
+                    <span>Security Estate</span>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <h3>Mortgage Calculator</h3>
+                <p>
+                    Use our mortgage calculator to estimate your monthly bond
+                    repayment for this property.
+                </p>
+                <a href="calculator.html">Use Mortgage Calculator</a>
+            </div>
+
+        </div>
+
+        <aside class="contact-agent-card">
+
+            <h3>Contact Agent</h3>
+
+            <div class="agent-profile">
+                <img src="featured2.jpg" alt="Agent photo">
+                <strong>Name &amp; Surname</strong>
+            </div>
+
+            <div class="contact-block">
+                <p>Enter details to send email</p>
+                <form action="#" method="post">
+                    <input type="text" name="name" placeholder="Full Name">
+                    <input type="email" name="email" placeholder="Email Address">
+                    <textarea name="message" rows="3" placeholder="Message"></textarea>
+                    <button type="submit">Send Email</button>
+                </form>
+            </div>
+
+            <div class="contact-block">
+                <p>Contact on number</p>
+                <a href="tel:+27111234567">+27 11 123 4567</a>
+            </div>
+
+        </aside>
+
+    </section>
+
+    <footer>
+       <div class="footer-container">
+
+            <div class="footer-column">
+
+                <h3>Dwellosophy</h3>
+
+                <p>
+                    South Africa's modern property
+                    marketplace connecting buyers,
+                    renters, sellers and agents.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Property</h3>
+
+                <a href="listing.html?type=buy">Buy</a>
+                <a href="listing.html?type=rent">Rent</a>
+                <a href="sell.html">Sell</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Company</h3>
+
+                <a href="about.html">About Us</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="agents.html">Agents</a>
+                <a href="advice.html">Advice</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Contact</h3>
+
+                <p>Johannesburg, South Africa</p>
+                <p>info@dwellosophy.co.za</p>
+                <p>+27 11 123 4567</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2025 Dwellosophy. All Rights Reserved.
+            </p>
+
+             <a href="admin-login.html">
+            Administration
+             </a>
+        </div>
+
+    </footer>
+
+</body>
+</html>

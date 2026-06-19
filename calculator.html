@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculator.css">
+    <script src="script.js" defer></script>
+    <title>Dwellosophy</title>
+</head>
+<body>
+
+ <header>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav>
+            <a href="index.html" class="logo">
+               <h1>Dwellosophy</h1>
+            </a>
+            <ul>
+                <li><a href="listing.html?type=rent">Rent</a></li>
+                <li><a href="listing.html?type=buy">Buy</a></li>
+                <li><a href="sell.html">Sell</a></li>
+                <li><a href="agents.html">Agents</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="advice.html">Advice</a></li>
+
+
+                <li class="auth-link"><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header> 
+
+<section class="calculator-section">
+
+
+<div class="calculator-card">
+
+
+<h2>Home Loan Calculator</h2>
+
+
+<p>
+Estimate your monthly bond repayment
+</p>
+
+
+
+
+<label>
+Property Price (R)
+</label>
+
+<input 
+type="number"
+id="price"
+placeholder="Example: 2500000">
+
+
+
+
+
+<label>
+Deposit (R)
+</label>
+
+<input 
+type="number"
+id="deposit"
+placeholder="Example: 250000">
+
+
+
+
+
+<label>
+Interest Rate (%)
+</label>
+
+<input 
+type="number"
+id="interest"
+value="11.75"
+step="0.01">
+
+
+
+
+
+<label>
+Loan Term (Years)
+</label>
+
+
+<select id="years">
+
+
+<option value="10">10 Years</option>
+
+<option value="15">15 Years</option>
+
+<option value="20" selected>20 Years</option>
+
+<option value="25">25 Years</option>
+
+<option value="30">30 Years</option>
+
+
+</select>
+
+
+
+
+
+<button onclick="calculateMortgage()">
+
+Calculate
+
+</button>
+
+
+
+
+<div class="result">
+
+
+<h3>Estimated Repayment</h3>
+
+
+<h1 id="monthly">
+R0
+</h1>
+
+
+<p id="loanAmount">
+Loan Amount: R0
+</p>
+
+
+<p id="totalPayment">
+Total Paid: R0
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+<footer>
+   <div class="footer-container">
+
+        <div class="footer-column">
+
+            <h3>Dwellosophy</h3>
+
+            <p>
+                South Africa's modern property
+                marketplace connecting buyers,
+                renters, sellers and agents.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Property</h3>
+
+            <a href="listing.html?type=buy">Buy</a>
+            <a href="listing.html?type=rent">Rent</a>
+            <a href="sell.html">Sell</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Company</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="agents.html">Agents</a>
+            <a href="advice.html">Advice</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <p>Johannesburg, South Africa</p>
+            <p>info@dwellosophy.co.za</p>
+            <p>+27 11 123 4567</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2025 Dwellosophy. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+</body>
+</html>

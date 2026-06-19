@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwellosophy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="sell.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav>
+        <a href="index.html" class="logo">
+          <h1>Dwellosophy</h1>
+        </a>
+
+        <ul>
+            <li><a href="listing.html?type=rent">Rent</a></li>
+            <li><a href="listing.html?type=buy">Buy</a></li>
+            <li><a href="sell.html">Sell</a></li>
+            <li><a href="agents.html">Agents</a></li>
+            <li><a href="calculator.html">Calculator</a></li>
+            <li><a href="advice.html">Advice</a></li>
+
+            <li class="auth-link"><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h2>Advertise Your Property</h2>
+
+    <p>
+        Reach thousands of buyers and renters across South Africa.
+    </p>
+
+</section>
+
+<section class="listing-form-section">
+
+    <form class="listing-form">
+
+        <h3>Property Details</h3>
+
+        <input type="text" placeholder="Property Title" required>
+
+        <select required>
+            <option selected disabled>Property Type</option>
+            <option>House</option>
+            <option>Apartment</option>
+            <option>Townhouse</option>
+            <option>Farm</option>
+            <option>Commercial</option>
+        </select>
+
+        <select required>
+            <option selected disabled>Listing Type</option>
+            <option>For Sale</option>
+            <option>To Rent</option>
+        </select>
+
+        <input type="text" placeholder="Province">
+
+        <input type="text" placeholder="City / Suburb">
+
+        <input type="number" placeholder="Price">
+
+        <input type="number" placeholder="Bedrooms">
+
+        <input type="number" placeholder="Bathrooms">
+
+        <textarea placeholder="Property Description"></textarea>
+
+        <button type="submit">
+            Submit Property
+        </button>
+
+    </form>
+
+    <div class="form-group">
+
+    <label>Upload Property Images (Max 25)</label>
+
+    <input
+        type="file"
+        id="propertyImages"
+        accept="image/*"
+        multiple>
+
+    <small>You may upload up to 25 images.</small>
+
+    <div id="imagePreview" class="image-preview"></div>
+
+</div>
+
+</section>
+
+<footer>
+   <div class="footer-container">
+
+        <div class="footer-column">
+
+            <h3>Dwellosophy</h3>
+
+            <p>
+                South Africa's modern property
+                marketplace connecting buyers,
+                renters, sellers and agents.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Property</h3>
+
+            <a href="listing.html?type=buy">Buy</a>
+            <a href="listing.html?type=rent">Rent</a>
+            <a href="sell.html">Sell</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Company</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="agents.html">Agents</a>
+            <a href="advice.html">Advice</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <p>Johannesburg, South Africa</p>
+            <p>info@dwellosophy.co.za</p>
+            <p>+27 11 123 4567</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2025 Dwellosophy. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

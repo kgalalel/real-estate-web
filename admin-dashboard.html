@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <h2>Dwellosophy Admin</h2>
+
+        <ul>
+            <li>Dashboard</li>
+            <li>Manage Listings</li>
+            <li>Manage Users</li>
+            <li>Pending Approvals</li>
+            <li>Website Settings</li>
+            <li>Reports</li>
+            <li>Logout</li>
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <h1>Admin Dashboard</h1>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Properties</h3>
+                <p>245</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Users</h3>
+                <p>1,234</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Agents</h3>
+                <p>58</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Listings</h3>
+                <p>12</p>
+            </div>
+
+        </div>
+
+        <section class="listing-management">
+
+            <h2>Pending Property Listings</h2>
+
+            <table>
+
+                <tr>
+                    <th>Property</th>
+                    <th>Seller</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+
+                <tr>
+                    <td>3 Bedroom House - Sandton</td>
+                    <td>John Smith</td>
+                    <td>Pending</td>
+                    <td>
+                        <button class="approve">
+                            Approve
+                        </button>
+
+                        <button class="delete">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2 Bedroom Apartment - Cape Town</td>
+                    <td>ABC Properties</td>
+                    <td>Pending</td>
+                    <td>
+                        <button class="approve">
+                            Approve
+                        </button>
+
+                        <button class="delete">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <section class="user-management">
+
+            <h2>Manage Users</h2>
+
+            <table>
+
+                <tr>
+                    <th>Name</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>Jane Doe</td>
+                    <td>Buyer</td>
+                    <td>Active</td>
+                    <td>
+                        <button class="delete">
+                            Suspend
+                        </button>
+                    </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
